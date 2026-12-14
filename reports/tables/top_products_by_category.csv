@@ -1,0 +1,19 @@
+category,rank_in_category,product_name,sub_category,revenue,units
+Beauty,1,Fragrance Item 0191,Fragrance,327744.0,126
+Beauty,2,Makeup Item 0175,Makeup,320421.0,121
+Beauty,3,Haircare Item 0157,Haircare,254186.0,132
+Books,1,Exam Prep Item 0211,Exam Prep,134322.0,107
+Books,2,Self Help Item 0217,Self Help,94141.0,116
+Books,3,Fiction Item 0201,Fiction,92465.0,93
+Electronics,1,Laptops Item 0013,Laptops,14544277.0,262
+Electronics,2,Mobiles Item 0012,Mobiles,11223951.0,216
+Electronics,3,Headphones Item 0029,Headphones,10188098.0,242
+Fashion,1,Accessories Item 0091,Accessories,908294.0,260
+Fashion,2,Men's Wear Item 0060,Men's Wear,893787.0,250
+Fashion,3,Women's Wear Item 0069,Women's Wear,840874.0,277
+Home & Kitchen,1,Cookware Item 0097,Cookware,4114697.0,205
+Home & Kitchen,2,Furniture Item 0118,Furniture,3320168.0,167
+Home & Kitchen,3,Decor Item 0132,Decor,3254313.0,178
+Sports,1,Cycling Item 0271,Cycling,1573037.0,122
+Sports,2,Yoga Item 0283,Yoga,1436244.0,118
+Sports,3,Yoga Item 0288,Yoga,1308535.0,149

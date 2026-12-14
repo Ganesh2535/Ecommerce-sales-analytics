@@ -1,0 +1,5 @@
+question,method,statistic,p_value
+Festive vs regular order value,Welch's t-test,-1.732167728721574,0.08326467731251781
+COD vs prepaid failed orders,Chi-square test,183.11652940220284,1.0115491995625268e-41
+Discount vs quantity,Spearman correlation,0.1949601961323291,1.1596904324778607e-212
+Monthly revenue trend,Linear regression (R²),0.24190095578168402,0.014642069505154153

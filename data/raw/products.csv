@@ -1,0 +1,289 @@
+product_id,product_name,category,sub_category,list_price,unit_cost
+P0001,Mobiles Item 0001,Electronics,Mobiles,17329,11115.07
+P0002,Mobiles Item 0002,Electronics,Mobiles,2659,1518.03
+P0003,Mobiles Item 0003,Electronics,Mobiles,1549,1223.49
+P0004,Mobiles Item 0004,Electronics,Mobiles,30079,18385.48
+P0005,Mobiles Item 0005,Electronics,Mobiles,9819,7153.71
+P0006,Mobiles Item 0006,Electronics,Mobiles,4579,3022.13
+P0007,Mobiles Item 0007,Electronics,Mobiles,22229,13489.97
+P0008,Mobiles Item 0008,Electronics,Mobiles,9699,5843.86
+P0009,Mobiles Item 0009,Electronics,Mobiles,1009,729.07
+P0010,Mobiles Item 0010,Electronics,Mobiles,21189,16928.54
+P0011,Mobiles Item 0011,Electronics,Mobiles,2179,1601.34
+P0012,Mobiles Item 0012,Electronics,Mobiles,59909,42603.99
+P0013,Laptops Item 0013,Electronics,Laptops,63959,51078.31
+P0014,Laptops Item 0014,Electronics,Laptops,31839,25465.52
+P0015,Laptops Item 0015,Electronics,Laptops,14899,10045.86
+P0016,Laptops Item 0016,Electronics,Laptops,52549,39818.42
+P0017,Laptops Item 0017,Electronics,Laptops,1609,1006.72
+P0018,Laptops Item 0018,Electronics,Laptops,3079,2351.79
+P0019,Laptops Item 0019,Electronics,Laptops,2739,1714.64
+P0020,Laptops Item 0020,Electronics,Laptops,9389,5342.62
+P0021,Laptops Item 0021,Electronics,Laptops,63439,42679.58
+P0022,Laptops Item 0022,Electronics,Laptops,2269,1401.57
+P0023,Laptops Item 0023,Electronics,Laptops,31359,22217.9
+P0024,Laptops Item 0024,Electronics,Laptops,7429,4701.82
+P0025,Headphones Item 0025,Electronics,Headphones,48839,36294.27
+P0026,Headphones Item 0026,Electronics,Headphones,22199,14684.64
+P0027,Headphones Item 0027,Electronics,Headphones,69139,50299.84
+P0028,Headphones Item 0028,Electronics,Headphones,6219,4913.87
+P0029,Headphones Item 0029,Electronics,Headphones,47809,35139.2
+P0030,Headphones Item 0030,Electronics,Headphones,27419,17984.31
+P0031,Headphones Item 0031,Electronics,Headphones,8939,5344.51
+P0032,Headphones Item 0032,Electronics,Headphones,13069,8396.56
+P0033,Headphones Item 0033,Electronics,Headphones,4479,3525.23
+P0034,Headphones Item 0034,Electronics,Headphones,2039,1544.53
+P0035,Headphones Item 0035,Electronics,Headphones,3369,1877.09
+P0036,Headphones Item 0036,Electronics,Headphones,1189,781.52
+P0037,Smartwatches Item 0037,Electronics,Smartwatches,7109,4479.12
+P0038,Smartwatches Item 0038,Electronics,Smartwatches,17939,12043.09
+P0039,Smartwatches Item 0039,Electronics,Smartwatches,1379,878.45
+P0040,Smartwatches Item 0040,Electronics,Smartwatches,1549,876.31
+P0041,Smartwatches Item 0041,Electronics,Smartwatches,2459,1783.13
+P0042,Smartwatches Item 0042,Electronics,Smartwatches,20179,15443.94
+P0043,Smartwatches Item 0043,Electronics,Smartwatches,26199,17916.81
+P0044,Smartwatches Item 0044,Electronics,Smartwatches,3849,2122.54
+P0045,Smartwatches Item 0045,Electronics,Smartwatches,16339,10169.86
+P0046,Smartwatches Item 0046,Electronics,Smartwatches,2939,2332.7
+P0047,Smartwatches Item 0047,Electronics,Smartwatches,2119,1182.63
+P0048,Smartwatches Item 0048,Electronics,Smartwatches,60279,37764.89
+P0049,Men's Wear Item 0049,Fashion,Men's Wear,909,518.34
+P0050,Men's Wear Item 0050,Fashion,Men's Wear,929,736.75
+P0051,Men's Wear Item 0051,Fashion,Men's Wear,2109,1409.77
+P0052,Men's Wear Item 0052,Fashion,Men's Wear,709,454.83
+P0053,Men's Wear Item 0053,Fashion,Men's Wear,1669,1024.12
+P0054,Men's Wear Item 0054,Fashion,Men's Wear,459,332.34
+P0055,Men's Wear Item 0055,Fashion,Men's Wear,3459,2682.06
+P0056,Men's Wear Item 0056,Fashion,Men's Wear,3199,2183.8
+P0057,Men's Wear Item 0057,Fashion,Men's Wear,2759,2156.4
+P0058,Men's Wear Item 0058,Fashion,Men's Wear,319,208.31
+P0059,Men's Wear Item 0059,Fashion,Men's Wear,529,422.77
+P0060,Men's Wear Item 0060,Fashion,Men's Wear,4099,3076.49
+P0061,Women's Wear Item 0061,Fashion,Women's Wear,689,542.95
+P0062,Women's Wear Item 0062,Fashion,Women's Wear,319,190.45
+P0063,Women's Wear Item 0063,Fashion,Women's Wear,1699,1271.28
+P0064,Women's Wear Item 0064,Fashion,Women's Wear,3599,2249.83
+P0065,Women's Wear Item 0065,Fashion,Women's Wear,899,596.67
+P0066,Women's Wear Item 0066,Fashion,Women's Wear,319,244.35
+P0067,Women's Wear Item 0067,Fashion,Women's Wear,769,461.26
+P0068,Women's Wear Item 0068,Fashion,Women's Wear,949,690.53
+P0069,Women's Wear Item 0069,Fashion,Women's Wear,3479,2100.77
+P0070,Women's Wear Item 0070,Fashion,Women's Wear,489,384.33
+P0071,Women's Wear Item 0071,Fashion,Women's Wear,1409,903.79
+P0072,Women's Wear Item 0072,Fashion,Women's Wear,519,414.58
+P0073,Footwear Item 0073,Fashion,Footwear,2269,1371.55
+P0074,Footwear Item 0074,Fashion,Footwear,389,233.33
+P0075,Footwear Item 0075,Fashion,Footwear,599,346.09
+P0076,Footwear Item 0076,Fashion,Footwear,569,329.56
+P0077,Footwear Item 0077,Fashion,Footwear,869,583.58
+P0078,Footwear Item 0078,Fashion,Footwear,1079,817.13
+P0079,Footwear Item 0079,Fashion,Footwear,609,470.01
+P0080,Footwear Item 0080,Fashion,Footwear,3859,3048.42
+P0081,Footwear Item 0081,Fashion,Footwear,499,305.11
+P0082,Footwear Item 0082,Fashion,Footwear,1729,1011.85
+P0083,Footwear Item 0083,Fashion,Footwear,379,215.43
+P0084,Footwear Item 0084,Fashion,Footwear,1649,1238.68
+P0085,Accessories Item 0085,Fashion,Accessories,619,484.91
+P0086,Accessories Item 0086,Fashion,Accessories,2779,1582.27
+P0087,Accessories Item 0087,Fashion,Accessories,939,532.42
+P0088,Accessories Item 0088,Fashion,Accessories,3939,2897.92
+P0089,Accessories Item 0089,Fashion,Accessories,2069,1491.08
+P0090,Accessories Item 0090,Fashion,Accessories,669,524.08
+P0091,Accessories Item 0091,Fashion,Accessories,4019,2953.45
+P0092,Accessories Item 0092,Fashion,Accessories,1119,628.63
+P0093,Accessories Item 0093,Fashion,Accessories,319,186.47
+P0094,Accessories Item 0094,Fashion,Accessories,1599,1198.49
+P0095,Accessories Item 0095,Fashion,Accessories,4319,2564.8
+P0096,Accessories Item 0096,Fashion,Accessories,649,365.73
+P0097,Cookware Item 0097,Home & Kitchen,Cookware,23709,17668.63
+P0098,Cookware Item 0098,Home & Kitchen,Cookware,2029,1407.91
+P0099,Cookware Item 0099,Home & Kitchen,Cookware,3009,1846.29
+P0100,Cookware Item 0100,Home & Kitchen,Cookware,489,305.26
+P0101,Cookware Item 0101,Home & Kitchen,Cookware,659,454.3
+P0102,Cookware Item 0102,Home & Kitchen,Cookware,879,643.64
+P0103,Cookware Item 0103,Home & Kitchen,Cookware,3099,2116.82
+P0104,Cookware Item 0104,Home & Kitchen,Cookware,19759,12460.07
+P0105,Cookware Item 0105,Home & Kitchen,Cookware,4289,2359.0
+P0106,Cookware Item 0106,Home & Kitchen,Cookware,7009,4735.53
+P0107,Cookware Item 0107,Home & Kitchen,Cookware,539,296.65
+P0108,Cookware Item 0108,Home & Kitchen,Cookware,6059,4336.28
+P0109,Furniture Item 0109,Home & Kitchen,Furniture,4959,3269.78
+P0110,Furniture Item 0110,Home & Kitchen,Furniture,4369,3026.99
+P0111,Furniture Item 0111,Home & Kitchen,Furniture,629,427.53
+P0112,Furniture Item 0112,Home & Kitchen,Furniture,2389,1805.86
+P0113,Furniture Item 0113,Home & Kitchen,Furniture,1619,1066.96
+P0114,Furniture Item 0114,Home & Kitchen,Furniture,23179,17931.64
+P0115,Furniture Item 0115,Home & Kitchen,Furniture,639,496.87
+P0116,Furniture Item 0116,Home & Kitchen,Furniture,389,296.94
+P0117,Furniture Item 0117,Home & Kitchen,Furniture,479,314.42
+P0118,Furniture Item 0118,Home & Kitchen,Furniture,23129,13282.11
+P0119,Furniture Item 0119,Home & Kitchen,Furniture,11519,7760.16
+P0120,Furniture Item 0120,Home & Kitchen,Furniture,339,267.17
+P0121,Decor Item 0121,Home & Kitchen,Decor,2829,2178.78
+P0122,Decor Item 0122,Home & Kitchen,Decor,13279,7352.03
+P0123,Decor Item 0123,Home & Kitchen,Decor,719,456.01
+P0124,Decor Item 0124,Home & Kitchen,Decor,2639,1498.86
+P0125,Decor Item 0125,Home & Kitchen,Decor,1299,979.0
+P0126,Decor Item 0126,Home & Kitchen,Decor,459,332.92
+P0127,Decor Item 0127,Home & Kitchen,Decor,1839,1043.96
+P0128,Decor Item 0128,Home & Kitchen,Decor,469,274.49
+P0129,Decor Item 0129,Home & Kitchen,Decor,3979,2275.32
+P0130,Decor Item 0130,Home & Kitchen,Decor,10629,7989.44
+P0131,Decor Item 0131,Home & Kitchen,Decor,289,223.12
+P0132,Decor Item 0132,Home & Kitchen,Decor,20519,11508.43
+P0133,Appliances Item 0133,Home & Kitchen,Appliances,19659,12185.94
+P0134,Appliances Item 0134,Home & Kitchen,Appliances,4949,2938.24
+P0135,Appliances Item 0135,Home & Kitchen,Appliances,10349,7870.19
+P0136,Appliances Item 0136,Home & Kitchen,Appliances,22519,17973.17
+P0137,Appliances Item 0137,Home & Kitchen,Appliances,289,206.49
+P0138,Appliances Item 0138,Home & Kitchen,Appliances,739,429.65
+P0139,Appliances Item 0139,Home & Kitchen,Appliances,409,320.7
+P0140,Appliances Item 0140,Home & Kitchen,Appliances,5419,3048.81
+P0141,Appliances Item 0141,Home & Kitchen,Appliances,23169,17422.0
+P0142,Appliances Item 0142,Home & Kitchen,Appliances,889,593.6
+P0143,Appliances Item 0143,Home & Kitchen,Appliances,6669,4795.06
+P0144,Appliances Item 0144,Home & Kitchen,Appliances,1869,1267.36
+P0145,Skincare Item 0145,Beauty,Skincare,169,114.1
+P0146,Skincare Item 0146,Beauty,Skincare,409,254.1
+P0147,Skincare Item 0147,Beauty,Skincare,329,234.33
+P0148,Skincare Item 0148,Beauty,Skincare,539,353.83
+P0149,Skincare Item 0149,Beauty,Skincare,239,188.92
+P0150,Skincare Item 0150,Beauty,Skincare,289,188.29
+P0151,Skincare Item 0151,Beauty,Skincare,259,187.98
+P0152,Skincare Item 0152,Beauty,Skincare,549,358.72
+P0153,Skincare Item 0153,Beauty,Skincare,2059,1523.39
+P0154,Skincare Item 0154,Beauty,Skincare,709,473.01
+P0155,Skincare Item 0155,Beauty,Skincare,2659,2098.26
+P0156,Skincare Item 0156,Beauty,Skincare,1239,916.91
+P0157,Haircare Item 0157,Beauty,Haircare,2219,1755.4
+P0158,Haircare Item 0158,Beauty,Haircare,189,151.07
+P0159,Haircare Item 0159,Beauty,Haircare,1229,858.07
+P0160,Haircare Item 0160,Beauty,Haircare,519,329.1
+P0161,Haircare Item 0161,Beauty,Haircare,1669,1191.01
+P0162,Haircare Item 0162,Beauty,Haircare,269,188.97
+P0163,Haircare Item 0163,Beauty,Haircare,229,154.4
+P0164,Haircare Item 0164,Beauty,Haircare,859,608.96
+P0165,Haircare Item 0165,Beauty,Haircare,229,131.42
+P0166,Haircare Item 0166,Beauty,Haircare,319,223.86
+P0167,Haircare Item 0167,Beauty,Haircare,2439,1816.52
+P0168,Haircare Item 0168,Beauty,Haircare,1399,884.95
+P0169,Makeup Item 0169,Beauty,Makeup,209,161.55
+P0170,Makeup Item 0170,Beauty,Makeup,669,384.76
+P0171,Makeup Item 0171,Beauty,Makeup,739,531.23
+P0172,Makeup Item 0172,Beauty,Makeup,389,214.85
+P0173,Makeup Item 0173,Beauty,Makeup,959,537.06
+P0174,Makeup Item 0174,Beauty,Makeup,549,415.15
+P0175,Makeup Item 0175,Beauty,Makeup,2989,1920.66
+P0176,Makeup Item 0176,Beauty,Makeup,159,107.04
+P0177,Makeup Item 0177,Beauty,Makeup,339,262.11
+P0178,Makeup Item 0178,Beauty,Makeup,1259,819.71
+P0179,Makeup Item 0179,Beauty,Makeup,1469,933.26
+P0180,Makeup Item 0180,Beauty,Makeup,709,553.51
+P0181,Fragrance Item 0181,Beauty,Fragrance,269,169.0
+P0182,Fragrance Item 0182,Beauty,Fragrance,2129,1416.78
+P0183,Fragrance Item 0183,Beauty,Fragrance,389,217.58
+P0184,Fragrance Item 0184,Beauty,Fragrance,519,350.4
+P0185,Fragrance Item 0185,Beauty,Fragrance,499,309.06
+P0186,Fragrance Item 0186,Beauty,Fragrance,449,319.06
+P0187,Fragrance Item 0187,Beauty,Fragrance,2159,1538.11
+P0188,Fragrance Item 0188,Beauty,Fragrance,1039,783.63
+P0189,Fragrance Item 0189,Beauty,Fragrance,239,149.44
+P0190,Fragrance Item 0190,Beauty,Fragrance,169,107.72
+P0191,Fragrance Item 0191,Beauty,Fragrance,2989,1890.03
+P0192,Fragrance Item 0192,Beauty,Fragrance,1969,1125.17
+P0193,Fiction Item 0193,Books,Fiction,349,222.62
+P0194,Fiction Item 0194,Books,Fiction,169,108.69
+P0195,Fiction Item 0195,Books,Fiction,579,389.42
+P0196,Fiction Item 0196,Books,Fiction,979,759.94
+P0197,Fiction Item 0197,Books,Fiction,369,293.51
+P0198,Fiction Item 0198,Books,Fiction,119,73.67
+P0199,Fiction Item 0199,Books,Fiction,309,214.96
+P0200,Fiction Item 0200,Books,Fiction,439,303.79
+P0201,Fiction Item 0201,Books,Fiction,1129,699.29
+P0202,Fiction Item 0202,Books,Fiction,909,626.76
+P0203,Fiction Item 0203,Books,Fiction,379,236.82
+P0204,Fiction Item 0204,Books,Fiction,229,148.19
+P0205,Exam Prep Item 0205,Books,Exam Prep,789,527.99
+P0206,Exam Prep Item 0206,Books,Exam Prep,149,110.25
+P0207,Exam Prep Item 0207,Books,Exam Prep,599,471.6
+P0208,Exam Prep Item 0208,Books,Exam Prep,419,299.0
+P0209,Exam Prep Item 0209,Books,Exam Prep,359,258.55
+P0210,Exam Prep Item 0210,Books,Exam Prep,319,186.44
+P0211,Exam Prep Item 0211,Books,Exam Prep,1449,1057.9
+P0212,Exam Prep Item 0212,Books,Exam Prep,519,347.91
+P0213,Exam Prep Item 0213,Books,Exam Prep,679,394.97
+P0214,Exam Prep Item 0214,Books,Exam Prep,239,138.9
+P0215,Exam Prep Item 0215,Books,Exam Prep,139,77.19
+P0216,Exam Prep Item 0216,Books,Exam Prep,769,466.65
+P0217,Self Help Item 0217,Books,Self Help,949,736.53
+P0218,Self Help Item 0218,Books,Self Help,159,115.63
+P0219,Self Help Item 0219,Books,Self Help,349,272.13
+P0220,Self Help Item 0220,Books,Self Help,369,237.9
+P0221,Self Help Item 0221,Books,Self Help,219,169.92
+P0222,Self Help Item 0222,Books,Self Help,179,135.49
+P0223,Self Help Item 0223,Books,Self Help,169,120.13
+P0224,Self Help Item 0224,Books,Self Help,339,195.32
+P0225,Self Help Item 0225,Books,Self Help,139,86.23
+P0226,Self Help Item 0226,Books,Self Help,799,585.06
+P0227,Self Help Item 0227,Books,Self Help,169,113.07
+P0228,Self Help Item 0228,Books,Self Help,129,94.04
+P0229,Technology Item 0229,Books,Technology,849,656.6
+P0230,Technology Item 0230,Books,Technology,1099,697.29
+P0231,Technology Item 0231,Books,Technology,199,154.06
+P0232,Technology Item 0232,Books,Technology,149,84.16
+P0233,Technology Item 0233,Books,Technology,229,169.48
+P0234,Technology Item 0234,Books,Technology,649,517.1
+P0235,Technology Item 0235,Books,Technology,259,160.31
+P0236,Technology Item 0236,Books,Technology,279,208.01
+P0237,Technology Item 0237,Books,Technology,179,140.86
+P0238,Technology Item 0238,Books,Technology,399,297.57
+P0239,Technology Item 0239,Books,Technology,939,628.85
+P0240,Technology Item 0240,Books,Technology,739,473.83
+P0241,Fitness Item 0241,Sports,Fitness,6909,5223.04
+P0242,Fitness Item 0242,Sports,Fitness,2539,1534.92
+P0243,Fitness Item 0243,Sports,Fitness,13279,10447.19
+P0244,Fitness Item 0244,Sports,Fitness,3159,2514.47
+P0245,Fitness Item 0245,Sports,Fitness,1949,1254.9
+P0246,Fitness Item 0246,Sports,Fitness,1639,920.26
+P0247,Fitness Item 0247,Sports,Fitness,2359,1690.36
+P0248,Fitness Item 0248,Sports,Fitness,389,238.81
+P0249,Fitness Item 0249,Sports,Fitness,4779,3576.59
+P0250,Fitness Item 0250,Sports,Fitness,14159,8683.8
+P0251,Fitness Item 0251,Sports,Fitness,7829,4642.8
+P0252,Fitness Item 0252,Sports,Fitness,429,314.16
+P0253,Cricket Item 0253,Sports,Cricket,1549,1159.4
+P0254,Cricket Item 0254,Sports,Cricket,789,476.0
+P0255,Cricket Item 0255,Sports,Cricket,2359,1365.45
+P0256,Cricket Item 0256,Sports,Cricket,779,460.82
+P0257,Cricket Item 0257,Sports,Cricket,919,681.32
+P0258,Cricket Item 0258,Sports,Cricket,409,287.51
+P0259,Cricket Item 0259,Sports,Cricket,2739,1874.93
+P0260,Cricket Item 0260,Sports,Cricket,1809,1295.18
+P0261,Cricket Item 0261,Sports,Cricket,8169,4823.87
+P0262,Cricket Item 0262,Sports,Cricket,6999,3957.02
+P0263,Cricket Item 0263,Sports,Cricket,1799,1219.48
+P0264,Cricket Item 0264,Sports,Cricket,559,319.98
+P0265,Cycling Item 0265,Sports,Cycling,339,189.61
+P0266,Cycling Item 0266,Sports,Cycling,2609,1536.36
+P0267,Cycling Item 0267,Sports,Cycling,6849,5306.18
+P0268,Cycling Item 0268,Sports,Cycling,829,490.04
+P0269,Cycling Item 0269,Sports,Cycling,1329,1023.85
+P0270,Cycling Item 0270,Sports,Cycling,1279,738.09
+P0271,Cycling Item 0271,Sports,Cycling,14089,9508.93
+P0272,Cycling Item 0272,Sports,Cycling,1009,780.37
+P0273,Cycling Item 0273,Sports,Cycling,11139,7509.93
+P0274,Cycling Item 0274,Sports,Cycling,879,589.51
+P0275,Cycling Item 0275,Sports,Cycling,609,407.76
+P0276,Cycling Item 0276,Sports,Cycling,639,450.85
+P0277,Yoga Item 0277,Sports,Yoga,5609,4444.33
+P0278,Yoga Item 0278,Sports,Yoga,7869,4497.4
+P0279,Yoga Item 0279,Sports,Yoga,589,402.24
+P0280,Yoga Item 0280,Sports,Yoga,719,398.03
+P0281,Yoga Item 0281,Sports,Yoga,5489,3509.9
+P0282,Yoga Item 0282,Sports,Yoga,329,222.8
+P0283,Yoga Item 0283,Sports,Yoga,13659,9829.49
+P0284,Yoga Item 0284,Sports,Yoga,479,325.04
+P0285,Yoga Item 0285,Sports,Yoga,10029,5651.95
+P0286,Yoga Item 0286,Sports,Yoga,3399,2482.35
+P0287,Yoga Item 0287,Sports,Yoga,4459,2619.85
+P0288,Yoga Item 0288,Sports,Yoga,10259,6469.0

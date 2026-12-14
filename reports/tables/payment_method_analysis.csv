@@ -1,0 +1,7 @@
+payment_method,orders,order_share_pct,avg_order_value,failed_order_pct
+UPI,11353,45.4,10632.0,9.7
+Credit Card,4185,16.7,10996.0,9.8
+Cash on Delivery,3705,14.8,10963.0,17.5
+Debit Card,3041,12.2,10325.0,10.7
+Wallet,1507,6.0,11845.0,9.2
+Net Banking,1209,4.8,10621.0,12.0

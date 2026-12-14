@@ -1,0 +1,16 @@
+region,city,revenue,customers,avg_order_value,revenue_share_pct
+South,Bengaluru,43309496.0,419,11308.0,18.0
+North,Delhi,34424569.0,440,10741.0,14.3
+West,Mumbai,32115029.0,458,11025.0,13.3
+West,Pune,20315475.0,294,9954.0,8.4
+South,Hyderabad,17531221.0,285,10104.0,7.3
+South,Chennai,15692329.0,240,10935.0,6.5
+East,Kolkata,15110130.0,236,11218.0,6.3
+West,Ahmedabad,12369648.0,195,9896.0,5.1
+North,Lucknow,11981644.0,135,10942.0,5.0
+Central,Indore,11719762.0,126,10832.0,4.9
+North,Jaipur,9538183.0,135,11646.0,4.0
+West,Nagpur,6617827.0,102,10488.0,2.7
+South,Kochi,4355238.0,86,12885.0,1.8
+East,Bhubaneswar,3913065.0,59,11342.0,1.6
+Unknown,Unknown,2213352.0,44,13663.0,0.9
